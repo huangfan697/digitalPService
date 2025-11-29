@@ -1,0 +1,48 @@
+{
+  "groups": [
+    {
+      "name": "aliyun.tts",
+      "type": "com.example.avatar.config.AliyunTtsProperties",
+      "sourceType": "com.example.avatar.config.AliyunTtsProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "aliyun.tts.app-key",
+      "type": "java.lang.String",
+      "description": "TTS 接口 appKey，必填。",
+      "sourceType": "com.example.avatar.config.AliyunTtsProperties"
+    },
+    {
+      "name": "aliyun.tts.format",
+      "type": "java.lang.String",
+      "description": "\/** 音频编码，默认 pcm。",
+      "sourceType": "com.example.avatar.config.AliyunTtsProperties"
+    },
+    {
+      "name": "aliyun.tts.sample-rate",
+      "type": "java.lang.Integer",
+      "description": "采样率，默认 16000。",
+      "sourceType": "com.example.avatar.config.AliyunTtsProperties"
+    },
+    {
+      "name": "aliyun.tts.token",
+      "type": "java.lang.String",
+      "description": "访问令牌 token，推荐通过鉴权接口定期刷新。",
+      "sourceType": "com.example.avatar.config.AliyunTtsProperties"
+    },
+    {
+      "name": "aliyun.tts.url",
+      "type": "java.lang.String",
+      "description": "可选：自定义网关 URL，默认官方 wss 地址。",
+      "sourceType": "com.example.avatar.config.AliyunTtsProperties"
+    },
+    {
+      "name": "aliyun.tts.voice",
+      "type": "java.lang.String",
+      "description": "可选：声线\/发音人（阿里云支持的 voice 名字），默认 xiaoyun。",
+      "sourceType": "com.example.avatar.config.AliyunTtsProperties"
+    }
+  ],
+  "hints": []
+}

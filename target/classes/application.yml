@@ -1,0 +1,7 @@
+server:
+  port: 8899
+aliyun:
+  tts:
+    app-key: Ivet4M0nYiadWD3m
+    token: 37462fc1f6244cf7b91539421ffc1f24
+
